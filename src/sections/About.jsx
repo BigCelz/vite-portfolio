@@ -26,12 +26,12 @@ const About = () => {
         </div>
 
         <Tabs defaultValue="item-1" className="flex flex-col md:flex-row gap-4" data-aos="fade-up" data-aos-duration="1500">
-          <TabsList className="flex md:flex-col gap-1 p-3 w-full md:w-48 items-start sm:mt-9 customized-background">
+          <TabsList className="flex md:flex-col gap-1 p-3 h-auto w-full md:w-48 items-start sm:mt-9 overflow-x-auto md:overflow-visible customized-background">
             <TabsTrigger
               value="item-1"
               className="!justify-start py-2 px-3 md:py-3 md:px-4 text-gray-800 dark:text-gray-200 font-medium hover:bg-gray-50 dark:hover:bg-gray-700 data-[state=active]:font-bold data-[state=active]:bg-gray-100 dark:data-[state=active]:bg-gray-700 rounded-md"
             >
-              Confidential
+              Uridium Technologies
             </TabsTrigger>
             <TabsTrigger
               value="item-2"
@@ -53,7 +53,7 @@ const About = () => {
               className="text-left px-4 py-5 !bg-none rounded-lg shadow-sm border border-gray-200 dark:border-gray-600 bg-gray-50 dark:bg-gray-700"
             >
               <h3 className="font-semibold mb-2 text-gray-800 dark:text-gray-100">
-                Frontend Developer @ Confidential
+                Frontend Developer @ Uridium Technologies
               </h3>
               <p className="mb-2 text-sm text-gray-500 dark:text-gray-400">
                 February 2026 - Present
