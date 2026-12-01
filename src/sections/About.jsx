@@ -26,27 +26,6 @@ const About = () => {
         </div>
 
         <Tabs defaultValue="item-1" className="flex flex-col md:flex-row gap-4" data-aos="fade-up" data-aos-duration="1500">
-          {/* <TabsList className="flex md:flex-col gap-1 p-3 h-auto w-full md:w-48 items-start sm:mt-9 overflow-x-auto md:overflow-visible customized-background">
-            <TabsTrigger
-              value="item-1"
-              className="!justify-start py-2 px-3 md:py-3 md:px-4 text-gray-800 dark:text-gray-200 font-medium hover:bg-gray-50 dark:hover:bg-gray-700 data-[state=active]:font-bold data-[state=active]:bg-gray-100 dark:data-[state=active]:bg-gray-700 rounded-md"
-            >
-              Uridium Technologies
-            </TabsTrigger>
-            <TabsTrigger
-              value="item-2"
-              className="!justify-start py-2 px-3 md:py-3 md:px-4 text-gray-800 dark:text-gray-200 font-medium hover:bg-gray-50 dark:hover:bg-gray-700 data-[state=active]:font-bold data-[state=active]:bg-gray-100 dark:data-[state=active]:bg-gray-700 rounded-md"
-            >
-              Activedge Technologies
-            </TabsTrigger>
-            <TabsTrigger
-              value="item-3"
-              className="!justify-start py-2 px-3 md:py-3 md:px-4 text-gray-800 dark:text-gray-200 font-medium hover:bg-gray-50 dark:hover:bg-gray-700 data-[state=active]:font-bold data-[state=active]:bg-gray-100 dark:data-[state=active]:bg-gray-700 rounded-md"
-            >
-              FigorateHQ
-            </TabsTrigger>
-          </TabsList> */}
-
           <TabsList className="flex md:flex-col justify-start gap-1 px-0 sm:px-3 h-auto w-full md:w-48 items-start sm:mt-9 overflow-x-auto md:overflow-visible customized-background">
             <TabsTrigger
               value="item-1"
@@ -77,12 +56,18 @@ const About = () => {
                 Frontend Developer @ Uridium Technologies
               </h3>
               <p className="mb-2 text-sm text-gray-500 dark:text-gray-400">
-                February 2026 - Present
+                February 2026 - Presentt
               </p>
               <ul className="list-disc list-outside ml-5 space-y-2">
                 <li className="text-sm text-gray-700 dark:text-gray-300">
-                  Built and maintained responsive, modern web applications using
-                  current frontend technologies.
+                  Built and maintained fintech back-office web applications
+                  using React and TypeScript, supporting internal teams with
+                  day-to-day financial operations.
+                </li>
+                <li className="text-sm text-gray-700 dark:text-gray-300">
+                  Developed admin dashboards and management interfaces for
+                  handling customer records, transactions, and approval
+                  workflows.
                 </li>
                 <li className="text-sm text-gray-700 dark:text-gray-300">
                   Translated Figma designs into pixel-perfect, responsive
@@ -90,18 +75,14 @@ const About = () => {
                   ensure design fidelity.
                 </li>
                 <li className="text-sm text-gray-700 dark:text-gray-300">
-                  Delivered a fully functional dashboard for a banking
-                  interface, providing users with a clean and intuitive
-                  financial management experience.
+                  Integrated REST APIs and worked closely with backend
+                  developers to ensure accurate, reliable data flow across
+                  back-office features.
                 </li>
                 <li className="text-sm text-gray-700 dark:text-gray-300">
-                  Consumed REST APIs and collaborated seamlessly with backend
-                  developers to ensure smooth data integration and
-                  functionality.
-                </li>
-                <li className="text-sm text-gray-700 dark:text-gray-300">
-                  Collaborated with cross-functional teams to deliver
-                  high-quality, scalable web solutions.
+                  Fixed bugs and refined UI across multiple codebases while
+                  collaborating with cross-functional teams to ship
+                  high-quality, scalable features.
                 </li>
               </ul>
             </TabsContent>
