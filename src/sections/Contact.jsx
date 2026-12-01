@@ -43,7 +43,7 @@ const Contact = () => {
                 chilaka.stanley2004@gmail.com
               </span>
             </a>
-            <a
+            {/* <a
               href="https://github.com/BigCelz"
               target="_blank"
               rel="noreferrer"
@@ -53,7 +53,7 @@ const Contact = () => {
               <span className="text-slate-200 text-sm sm:text-base">
                 GitHub
               </span>
-            </a>
+            </a> */}
             <a
               href="https://www.linkedin.com/in/stanley-chilaka-50006b2a8/"
               target="_blank"

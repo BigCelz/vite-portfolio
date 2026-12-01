@@ -105,21 +105,10 @@ const Navbar = () => {
       >
         {/* Top - Logo / Title */}
         <div>
-          {/* <div className="mb-6 border-b flex justify-between border-gray-300 dark:border-gray-700 !pb-4">
-            <div className="flex flex-col items-center gap-3">
-              <h2 className="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-2">
-                Stanley Chilaka
-              </h2>
-              <p className="text-sm text-gray-600 dark:text-gray-400">
-                Frontend Developer
-              </p>
-            </div>
-          </div> */}
-
           <div className="mb-6 border-b flex justify-between border-gray-300 dark:border-gray-700 !pb-4">
             <div className="flex flex-col items-start">
               <h2 className="text-2xl font-bold text-gray-800 dark:text-gray-100  whitespace-normal">
-                S.C
+                Stanley
               </h2>
               <p className="text-sm text-gray-600 dark:text-gray-400">
                 Frontend Developer
@@ -139,28 +128,28 @@ const Navbar = () => {
             <a
               href="#projects"
               onClick={() => setIsOpen(false)}
-              className="flex items-center gap-2 hover:text-cyan-500 font-medium transition border-b border-gray-300 dark:border-gray-700 !py-4"
+              className="flex items-center gap-2 hover:text-cyan-500 font-medium transition !border-b !border-gray-300 dark:border-gray-700 !py-4"
             >
               <FaReact /> Projects
             </a>
             <a
               href="#tech"
               onClick={() => setIsOpen(false)}
-              className="flex items-center gap-2 hover:text-cyan-500 font-medium transition border-b border-gray-300 dark:border-gray-700 !py-4"
+              className="flex items-center gap-2 hover:text-cyan-500 font-medium transition !border-b !border-gray-300 dark:border-gray-700 !py-4"
             >
               <FaNodeJs /> Tech
             </a>
             <a
               href="#about"
               onClick={() => setIsOpen(false)}
-              className="flex items-center gap-2 hover:text-cyan-500 font-medium transition border-b border-gray-300 dark:border-gray-700 !py-4"
+              className="flex items-center gap-2 hover:text-cyan-500 font-medium transition !border-b !border-gray-300 dark:border-gray-700 !py-4"
             >
               <FaUser /> About
             </a>
             <a
               href="#contact"
               onClick={() => setIsOpen(false)}
-              className="flex items-center gap-2 hover:text-cyan-500 font-medium transition border-b border-gray-300 dark:border-gray-700 !py-4"
+              className="flex items-center gap-2 hover:text-cyan-500 font-medium transition !border-b !border-gray-300 dark:border-gray-700 !py-4"
             >
               <HiOutlineMail /> Contact
             </a>
